@@ -1,0 +1,322 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #f5f5dc;
+    font-family: Arial, sans-serif;
+}
+
+
+
+.header{
+    background-color: #8B0000;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.header h1{
+    font-size: 45px;
+    font-family: Georgia, serif;
+}
+
+.header p{
+    margin-top: 8px;
+    font-size: 18px;
+}
+
+
+
+.nav{
+    background-color: #222;
+    text-align: center;
+    padding: 15px;
+}
+
+.nav a{
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+.nav a:hover{
+    color: gold;
+}
+
+
+
+.breaking{
+    background-color: red;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+
+
+.main{
+    width: 90%;
+    margin: 20px auto;
+}
+
+
+
+.headline{
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #ccc;
+    margin-bottom: 20px;
+}
+
+.headline img{
+    width: 100%;
+    height: 300px;
+    background-color: lightgray;
+}
+
+.headline h2{
+    color: #8B0000;
+    margin: 15px 0;
+}
+
+.headline p{
+    text-align: justify;
+    line-height: 1.6;
+}
+
+
+
+.politics{
+    float: left;
+    width: 48%;
+    background-color: white;
+    border: 1px solid #ccc;
+    padding: 15px;
+}
+
+.politics img{
+    width: 100%;
+    height: 180px;
+    background-color: lightgray;
+}
+
+.politics h3{
+    color: #8B0000;
+    margin: 10px 0;
+}
+
+
+
+.sports{
+    float: right;
+    width: 48%;
+    background-color: white;
+    border: 1px solid #ccc;
+    padding: 15px;
+}
+
+.sports img{
+    width: 100%;
+    height: 180px;
+    background-color: lightgray;
+}
+
+.sports h3{
+    color: #8B0000;
+    margin: 10px 0;
+}
+
+
+
+.business{
+    float: left;
+    width: 65%;
+    background-color: white;
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+.business img{
+    width: 100%;
+    height: 220px;
+    background-color: lightgray;
+}
+
+.business h3{
+    color: #8B0000;
+    margin: 10px 0;
+}
+
+
+
+.sidebar{
+    float: right;
+    width: 30%;
+    background-color: white;
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+.sidebar h3{
+    color: #8B0000;
+    margin-bottom: 15px;
+}
+
+.sidebar ul{
+    margin-left: 20px;
+}
+
+.sidebar li{
+    margin-bottom: 10px;
+}
+
+
+
+.footer{
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+
+.clear{
+    clear: both;
+}
+
+
+
+.caption{
+    text-align: center;
+    font-size: 14px;
+    color: gray;
+    margin-top: 8px;
+}
+
+
+
+.main a{
+    color: darkred;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.main a:hover{
+    text-decoration: underline;
+}
+
+
+
+.editor{
+    background-color: white;
+    border: 1px solid #ccc;
+    border-top: 5px solid darkred;
+    padding: 15px;
+    margin: 20px 0;
+}
+
+.editor h3{
+    color: darkred;
+    margin-bottom: 10px;
+}
+
+.editor img{
+    width: 100%;
+    height: 220px;
+    background-color: lightgray;
+}
+
+.editor p{
+    margin-top: 10px;
+    text-align: justify;
+}
+
+
+
+.advert{
+    float: left;
+    width: 48%;
+    background-color: #FFF8DC;
+    border: 2px solid goldenrod;
+    padding: 15px;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.advert h3{
+    color: darkred;
+}
+
+.advert img{
+    width: 100%;
+    height: 180px;
+    background-color: lightgray;
+    margin: 10px 0;
+}
+
+
+
+.trending{
+    float: right;
+    width: 48%;
+    background-color: white;
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+.trending h3{
+    color: darkred;
+    margin-bottom: 10px;
+}
+
+.trending ul{
+    margin-left: 20px;
+}
+
+.trending li{
+    margin-bottom: 8px;
+}
+
+
+
+.headline,
+.politics,
+.sports,
+.business,
+.sidebar{
+    border-top: 4px solid darkred;
+}
+
+
+
+.headline p::first-letter{
+    font-size: 30px;
+    font-weight: bold;
+    color: darkred;
+    font-family: Georgia, serif;
+}
+
+
+
+hr{
+    margin: 15px 0;
+}
+
+
+
+.footer h3{
+    color: gold;
+}
+
+.footer hr{
+    width: 60%;
+    margin: 15px auto;
+}
